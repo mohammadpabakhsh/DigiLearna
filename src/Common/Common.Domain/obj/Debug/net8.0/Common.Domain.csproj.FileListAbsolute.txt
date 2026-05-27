@@ -1,0 +1,11 @@
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/bin/Debug/net8.0/Common.Domain.deps.json
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/bin/Debug/net8.0/Common.Domain.dll
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/bin/Debug/net8.0/Common.Domain.pdb
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/obj/Debug/net8.0/Common.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/obj/Debug/net8.0/Common.Domain.AssemblyInfoInputs.cache
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/obj/Debug/net8.0/Common.Domain.AssemblyInfo.cs
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/obj/Debug/net8.0/Common.Domain.csproj.CoreCompileInputs.cache
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/obj/Debug/net8.0/Common.Domain.dll
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/obj/Debug/net8.0/refint/Common.Domain.dll
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/obj/Debug/net8.0/Common.Domain.pdb
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Common/Common.Domain/obj/Debug/net8.0/ref/Common.Domain.dll

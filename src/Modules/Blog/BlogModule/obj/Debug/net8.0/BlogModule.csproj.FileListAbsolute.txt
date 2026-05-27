@@ -1,0 +1,17 @@
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/bin/Debug/net8.0/BlogModule.deps.json
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/bin/Debug/net8.0/BlogModule.dll
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/bin/Debug/net8.0/BlogModule.pdb
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/bin/Debug/net8.0/Common.Domain.dll
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/bin/Debug/net8.0/Common.Domain.pdb
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.csproj.AssemblyReference.cache
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.AssemblyInfoInputs.cache
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.AssemblyInfo.cs
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.csproj.CoreCompileInputs.cache
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.csproj.Up2Date
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.dll
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/refint/BlogModule.dll
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.pdb
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/ref/BlogModule.dll
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/bin/Debug/net8.0/BlogModule.runtimeconfig.json
+/Users/mohammadmac/RiderProjects/DigiLearn/src/Modules/Blog/BlogModule/obj/Debug/net8.0/BlogModule.genruntimeconfig.cache
